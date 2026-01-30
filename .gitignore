@@ -1,0 +1,22 @@
+# =====================
+# ROOT IGNORE
+# =====================
+
+# Node (API)
+API_Principios_Solid/node_modules/
+API_Principios_Solid/.env
+
+# Flutter (APP)
+APP_Principios_Solid/build/
+APP_Principios_Solid/.dart_tool/
+APP_Principios_Solid/.flutter-plugins*
+APP_Principios_Solid/.packages
+
+# Firebase / Secrets
+**/firebase-service-account.json
+**/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
